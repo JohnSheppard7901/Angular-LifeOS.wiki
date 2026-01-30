@@ -41,21 +41,7 @@ This will show the Angular CLI version and other environment info.
   ```bash
   ng new lifeos-app
 
-You will see some interactive prompts.
-
-For example: **Which stylesheet format would you like to use?**
-
-You can choose between:
-
-- CSS  
-- SCSS  
-- Sass  
-- Less  
-- Stylus  
-
-**Recommended: SCSS** – SCSS provides features like variables, nesting, and better structure, which are very useful for larger and more complex projects.
-
-After answering these questions, Angular CLI will generate the project structure and install all required dependencies.
+You will see some interactive prompts. After answering these, Angular CLI will generate the project structure and install all required dependencies.
 
 ---
 
