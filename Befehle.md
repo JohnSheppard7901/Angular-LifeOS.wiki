@@ -1,1 +1,1 @@
-**Generate a new component:** `ng g c folder/name`
+**Generate a new component:** `ng g c folder/name` or `ng generate component folder/name`
