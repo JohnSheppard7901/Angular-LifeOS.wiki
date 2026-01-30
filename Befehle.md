@@ -1,0 +1,1 @@
+**Generate a new component:** `ng g c folder/name`
