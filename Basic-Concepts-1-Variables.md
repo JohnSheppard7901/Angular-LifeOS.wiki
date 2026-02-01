@@ -110,7 +110,7 @@ export class AppComponent {
 <button (click)="changeName()">Change name toggle</button>
 
 ```
-
+When the user clicks the Change name toggle button, Angular calls `changeName()` and automatically updates the paragraph text to reflect the new name value.
 
 ## 4. Two-Way Binding
 Purpose: Keep a component property and a form input in sync automatically.
@@ -118,5 +118,22 @@ Purpose: Keep a component property and a form input in sync automatically.
 - Uses `[(ngModel)]` directive (requires `FormsModule`).
 
 
+```ts
+// TypeScript
+export class AppComponent {
+  name: string = "";
+}
+```
+
+```html
+<!-- HTML -->
+<p>
+   <input type="text" [(ngModel)]="name">
+</p>
+
+```
+
+- The user types in the input → name updates automatically.
+- Component changes name → input field updates automatically.
 
 Perfect for forms, search bars, or any input where the UI and data must stay consistent.
