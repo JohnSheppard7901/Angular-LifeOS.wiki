@@ -3,9 +3,8 @@
 ## 1. Rendering a Specific Component Directly
 
 A component can be rendered explicitly by using its selector inside another component’s template.
-First add the components name in other components imports, then add selector name in html as a tag: 
-`<app-task-list></app-task-list>`. Angular creates and inserts the TaskListComponent wherever its selector appears.
-
+First add the **component’s** name to the **imports** of another component, then add the selector name in the HTML as a tag:
+`<app-task-list></app-task-list>`. Angular creates and inserts the **TaskListComponent instance** wherever its selector appears.
 
 
 ## 2. Rendering Components via Layout and Router
@@ -41,3 +40,20 @@ Example
 }
 ```
 This allows components to appear or disappear dynamically without routing.
+
+
+---
+
+
+# Routing
+
+```ts
+import { Routes } from '@angular/router';
+import { DashboardComponent } from './pages/dashboard.component';
+import { TasksComponent } from './pages/tasks.component';
+
+export const routes: Routes = [
+  { path: 'dashboard', component: DashboardComponent },
+  { path: 'tasks', component: TasksComponent }
+];
+```
