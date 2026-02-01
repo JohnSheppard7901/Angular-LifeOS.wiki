@@ -1,28 +1,50 @@
 # Data Binding
 
-es gibt 4 arten von data binding
+Angular's data binding is the mechanism that connects your TypeScript code (component) with your HTML template, ensuring that your UI and your application data stay in sync automatically.
+
+There are four types of data binding in Angular:
+- Interpolation
+- Property Binding
+- Event Binding
+- Two-Way Binding
 
 ## 1. Interpolation:
+
+Purpose: Display data from the component in the HTML.
+- One-way binding: from component → template
+- The template shows the value, but changing the template does not affect the component variable.
+
 
 Nur einseitig: HTML bekommt den Wert aus der ts file, Code wird nicht beeinflusst.
 ```ts
 // TypeScript
-name: string = "John";
+export class AppComponent {
+  name: string = "John";
+}
 ```
 
 ```html
 <!-- HTML -->
 <p>Hello {{ name }}</p>
 ```
+What happens:
+Angular replaces {{ name }} with "John" when rendering the template.
+If name changes in the component, Angular automatically updates the displayed value.
+
 
 
 ## 2. Property Binding:
 
-ist so wie interpolation einseitig, verbindet den code aber mit HTML-Element-Eigenschaften, z. B. `src`, `value``,...
-Example 1:
+Purpose: Bind a component property to an HTML element property (like `src`, `value`, `disabled`, etc.)
+- One-way binding: from component → template
+- Useful when you want to dynamically set element attributes or properties.
+
+**Example 1 – Image source:**
 ```ts
 // TypeScript
-imageUrl = 'logo.png';
+export class AppComponent {
+  imageUrl: string = 'logo.png';
+}
 ```
 
 ```html
@@ -30,26 +52,22 @@ imageUrl = 'logo.png';
 <img [src]="imageUrl">
 ```
 
+Angular sets the src attribute automatically.
+Changing imageUrl in the component updates the displayed image in the template.
 
-Angular setzt automatisch src="logo.png" im HTML.
-Ändert sich imageUrl im Code, ändert sich auch das Bild.
 
-
-Example 2:
+**Example 2 – Dynamic CSS class:**
 ```css
 /* CSS */
-.color1{
-    color: red;
-}
-
-.color2{
-    color: blue;
-};
+.color1 { color: red; }
+.color2 { color: blue; }
 ```
 
 ```ts
 // TypeScript
-color: string = "color2";
+export class AppComponent {
+  color: string = "color2";
+}
 ```
 
 ```html
@@ -59,7 +77,9 @@ color: string = "color2";
 </p>
 ```
 
-
+Angular sets the element's class to color2.
+Changing color in the component updates the element's style automatically.
 
 
 ## 3. Event Binding
+für funktionen
