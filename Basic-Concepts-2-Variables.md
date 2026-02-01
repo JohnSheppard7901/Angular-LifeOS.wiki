@@ -8,7 +8,7 @@ There are four types of data binding in Angular:
 - Event Binding
 - Two-Way Binding
 
-## 1. Interpolation:
+## 1. Interpolation
 
 Purpose: Display data from the component in the HTML.
 - One-way binding: from component → template
@@ -33,7 +33,7 @@ If name changes in the component, Angular automatically updates the displayed va
 
 
 
-## 2. Property Binding:
+## 2. Property Binding
 
 Purpose: Bind a component property to an HTML element property (like `src`, `value`, `disabled`, etc.)
 - One-way binding: from component → template
@@ -82,4 +82,41 @@ Changing color in the component updates the element's style automatically.
 
 
 ## 3. Event Binding
-für funktionen
+Purpose: Respond to user actions in the template and trigger component methods.
+- One-way binding: from template → component
+- Common events: `click`, `input`, `submit`, `mouseenter`, etc.
+
+
+```ts
+// TypeScript
+export class AppComponent {
+  name: string = "John";
+
+  changeName() {
+    if(this.name === "John"){
+      this.name = "Rodney";
+    }else{
+      this.name = "John";
+    } 
+  }
+}
+```
+
+```html
+<!-- HTML -->
+<p>
+   Hello {{name}}
+</p>
+<button (click)="changeName()">Change name toggle</button>
+
+```
+
+
+## 4. Two-Way Binding
+Purpose: Keep a component property and a form input in sync automatically.
+- Two-way binding: changes in the component update the UI, and changes in the UI update the component.
+- Uses `[(ngModel)]` directive (requires `FormsModule`).
+
+
+
+Perfect for forms, search bars, or any input where the UI and data must stay consistent.
