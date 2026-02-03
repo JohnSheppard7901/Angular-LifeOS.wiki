@@ -72,3 +72,41 @@ export const routes: Routes = [
 
 Meaning: `/dashboard` renders `DashboardComponent`, `/tasks` renders `TasksComponent`.
 If a route is not defined here, it does not exist in the application.
+
+--- 
+
+**Routing with a Layout Component**
+
+In real-world applications, routes are often grouped under a layout component.
+```ts
+export const routes = [
+  {
+    path: '',
+    component: LayoutComponent,
+    children: [
+      { path: 'dashboard', component: DashboardComponent },
+      { path: 'tasks', component: TasksComponent }
+    ]
+  }
+];
+```
+
+
+```html
+<nav>Navigation</nav>
+
+<router-outlet></router-outlet>
+```
+In this setup:
+- the layout component (Navbar) stays visible
+- only the content inside router-outlet changes
+
+
+## Navigating Between Routes
+
+Navigation can be triggered using routerLink.
+
+```html
+<a routerLink="/dashboard">Dashboard</a>
+<a routerLink="/tasks">Tasks</a>
+```
