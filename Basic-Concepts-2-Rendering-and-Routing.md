@@ -47,6 +47,18 @@ This allows components to appear or disappear dynamically without routing.
 
 # Routing
 
+Routing in Angular is used to control which component is shown for a specific URL.
+It allows an application to behave like a multi-page app while actually being a Single Page Application (SPA).
+
+
+All routes are defined in the `app.routes.ts` file.
+
+In this file you decide:
+- which routes exist
+- how they are named (URL paths)
+- which components they render
+
+
 ```ts
 import { Routes } from '@angular/router';
 import { DashboardComponent } from './pages/dashboard.component';
@@ -57,3 +69,21 @@ export const routes: Routes = [
   { path: 'tasks', component: TasksComponent }
 ];
 ```
+
+Meaning: `/dashboard` renders `DashboardComponent`, `/tasks` renders `TasksComponent`.
+If a route is not defined here, it does not exist in the application.
+
+
+### Rendering Routed Components
+
+Routing does not automatically display components.
+You must define where routed components are allowed to appear.
+
+This is done using router-outlet.
+
+HTML Example
+`<router-outlet></router-outlet>`
+
+
+The router-outlet acts as a placeholder.
+Angular renders the component of the active route at this position.
