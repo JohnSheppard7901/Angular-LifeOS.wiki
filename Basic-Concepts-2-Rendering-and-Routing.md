@@ -72,18 +72,3 @@ export const routes: Routes = [
 
 Meaning: `/dashboard` renders `DashboardComponent`, `/tasks` renders `TasksComponent`.
 If a route is not defined here, it does not exist in the application.
-
-
-### Rendering Routed Components
-
-Routing does not automatically display components.
-You must define where routed components are allowed to appear.
-
-This is done using router-outlet.
-
-HTML Example
-`<router-outlet></router-outlet>`
-
-
-The router-outlet acts as a placeholder.
-Angular renders the component of the active route at this position.
