@@ -56,3 +56,23 @@ Start the development server:
 
 At this point, the Angular application is running locally and ready for development.
 
+
+--- 
+
+## 3. Bootstrap Setup (npm)
+
+This project uses Bootstrap installed via npm:
+```bash
+npm install bootstrap
+```
+Add Bootstrap CSS to `angular.json`:
+
+```json
+"styles": [
+  "node_modules/bootstrap/dist/css/bootstrap.min.css",
+  "src/styles.css"
+]
+```
+
+Make sure Bootstrap is listed before your own styles.
+
