@@ -137,3 +137,55 @@ export class AppComponent {
 - Component changes name → input field updates automatically.
 
 Perfect for forms, search bars, or any input where the UI and data must stay consistent.
+
+---
+
+# Signal
+
+- A **signal** is a smart variable that notifies the UI when it changes.
+- It allows **reactive updates** without explicitly using Observables or manual change detection.
+
+
+```ts
+import { signal } from '@angular/core';
+
+export class CounterComponent {
+  // Create a signal with initial value 0
+  counter = signal(0);
+
+  increment() {
+    this.counter.set(this.counter() + 1); // update the signal
+  }
+}
+```
+
+```html
+<p>Count: {{ counter() }}</p>
+<button (click)="increment()">Increment</button> <!-- <-uses event binding -->
+```
+
+- counter is a signal holding a number.
+- counter() in html reads the value.
+- counter.set() updates the value.
+- The template automatically updates whenever the signal changes.
+
+
+The signal is only changed by the component, which means: only in the TypeScript code (the *.ts file of the component).
+
+The HTML/template can read the value, e.g., {{ counter() }}. But the template (html code) cannot directly change the value. There is no automatic two-way binding like with [(ngModel)].
+
+
+Other signal examples:
+
+```ts
+
+```
+
+```ts
+
+```
+
+
+```ts
+
+```
