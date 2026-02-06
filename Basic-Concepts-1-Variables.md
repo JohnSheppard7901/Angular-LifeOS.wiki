@@ -183,8 +183,7 @@ Other signal examples:
 // TypeScript
 
 //String
-  firstName: Signal<string> = signal("John"); //with typecast
-  lastName = signal("Sheppard");              //without typecast
+  lastName = signal("Sheppard");              
 
   //int
   roomNr = signal(409);
@@ -193,8 +192,7 @@ Other signal examples:
   done = signal(false);
 
   //Array
-  cityList: Signal<Array<string>> = 
-    signal(["Atlantis", "Mexiko City", "Honkong"]);
+  cityList = signal(["Atlantis", "Mexiko City", "Honkong"]);
 
   //Object
   person = signal({
