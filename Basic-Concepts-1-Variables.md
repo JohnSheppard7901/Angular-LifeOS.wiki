@@ -147,6 +147,7 @@ Perfect for forms, search bars, or any input where the UI and data must stay con
 
 
 ```ts
+// TypeScript
 import { signal } from '@angular/core';
 
 export class CounterComponent {
@@ -160,6 +161,7 @@ export class CounterComponent {
 ```
 
 ```html
+<!-- HTML -->
 <p>Count: {{ counter() }}</p>
 <button (click)="increment()">Increment</button> <!-- <-uses event binding -->
 ```
@@ -178,10 +180,35 @@ The HTML/template can read the value, e.g., {{ counter() }}. But the template (h
 Other signal examples:
 
 ```ts
+// TypeScript
 
+//String
+  firstName: Signal<string> = signal("John"); //with typecast
+  lastName = signal("Sheppard");              //without typecast
+
+  //int
+  roomNr = signal(409);
+
+  //boolean
+  done = signal(false);
+
+  //Array
+  cityList: Signal<Array<string>> = 
+    signal(["Atlantis", "Mexiko City", "Honkong"]);
+
+  //Object
+  person = signal({
+    name: "Frey",
+    age: 25
+  });
 ```
 
-```ts
+```html
+<!-- HTML -->
+
+ <p> {{ ( done() ) }} </p>
+ <p> {{ (cityList() ) }} </p>
+ <p> {{ (person().name) }}</p>
 
 ```
 
