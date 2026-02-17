@@ -10,3 +10,7 @@ This project is built primarily as a hands-on learning environment to deeply und
 * [1. Variables](1.-Variables)
 * [2. Rendering and Routing](2.-Rendering-and-Routing)
 * [3. Control Flow Statements](3.-Control-Flow-Statements)
+
+
+Problems I encountered:
+* [Checkbox Handling and State Updates with Angular Signals](Problem:-Checkbox-Handling-and-State-Updates-with-Angular-Signals)
