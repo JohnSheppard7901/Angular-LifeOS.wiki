@@ -5,7 +5,8 @@ LifeOS is a web-based life dashboard application that helps manage everyday task
 This project is built primarily as a hands-on learning environment to deeply understand modern Angular development, architecture, and real-world application structure.
 
 # Documentation Structure
-1. [Project Setup & Prerequisites](Project-Setup-&-Prerequisites)
-1. [Important Terminal Commands](Terminal-Commands)
-1. [Variables](1.-Variables)
-1. [Rendering and Routing](2.-Rendering-and-Routing)
+* [Project Setup & Prerequisites](Project-Setup-&-Prerequisites)
+* [Important Terminal Commands](Terminal-Commands)
+* [1. Variables](1.-Variables)
+* [2. Rendering and Routing](2.-Rendering-and-Routing)
+* [3. Control Flow Statements](3.-Control-Flow-Statements)
